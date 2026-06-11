@@ -22,6 +22,6 @@ Ensure you have Python 3.13+ installed on your system.
 ### 2. Installation
 Clone the repository and install the required dependencies:
 ```bash
-git clone [https://github.com/YOUR_GITHUB_USERNAME/ai-us-stock-auto-trading.git](https://github.com/YOUR_GITHUB_USERNAME/ai-us-stock-auto-trading.git)
+git clone [https://github.com/shap1126-ship-it/ai-us-stock-auto-trading.git](https://github.com/shap1126-ship-it/ai-us-stock-auto-trading.git)
 cd ai-us-stock-auto-trading
 pip install -r requirements.txt
